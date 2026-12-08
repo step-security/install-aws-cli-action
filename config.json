@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "unfor19/install-aws-cli-action",
+    "synced_tag": "1.0.8",
+    "synced_commit": "f5b46b7f32cf5e7ebd652656c5036bf83dd1e60c",
+    "archived": false
+  }
+}
